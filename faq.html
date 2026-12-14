@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanya jawab DesktopTV</title>
+<meta name="description" content="Pertanyaan yang sering muncul tentang DesktopTV: tombol Home, PIN, koneksi HP, perangkat yang didukung, jadwal bola, dan pembaruan.">
+<meta name="theme-color" content="#0b0d1f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tanya jawab DesktopTV">
+<meta property="og:description" content="Pertanyaan yang sering muncul tentang DesktopTV: tombol Home, PIN, koneksi HP, perangkat yang didukung, jadwal bola, dan pembaruan.">
+<meta property="og:image" content="https://riieltime.github.io/Desktoptv/img/tv-beranda.jpg">
+<link rel="icon" type="image/png" sizes="64x64" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="./"><img src="img/icon-64.png" alt="" width="34" height="34">DesktopTV</a>
+<nav aria-label="Menu utama"><ul>
+<li><a href="./">Beranda</a></li>
+<li><a href="panduan.html">Panduan</a></li>
+<li><a href="faq.html" aria-current="page">Tanya jawab</a></li>
+<li><a href="./#unduh">Unduh</a></li>
+</ul></nav>
+</div>
+</header>
+<main>
+
+<div class="wrap">
+<div class="page-head">
+<h1>Tanya jawab</h1>
+<p class="sub">Jawaban untuk pertanyaan yang paling sering muncul. Belum ketemu? Tanyakan di <a href="https://t.me/desktoptv">channel Telegram</a>.</p>
+</div>
+
+<details id="home">
+<summary>Tombol Home malah kembali ke launcher bawaan TV box</summary>
+<p>Sebagian TV box dan STB mengunci tombol Home ke launcher bawaan, dan pilihan launcher utama di Android diabaikan. Cobalah:</p>
+<ol>
+<li>Saat menekan Home, kalau muncul dialog pemilihan launcher, pilih DesktopTV lalu <b>Selalu</b>.</li>
+<li>Kalau TV box-mu bisa memakai ADB atau root, perintah <code>cmd package set-home-activity com.aish.windows/com.win11tv.launcher.MainActivity</code> bisa dicoba. Perintah ini belum tentu berhasil di semua perangkat, jadi lakukan atas tanggung jawab sendiri.</li>
+</ol>
+</details>
+
+<details id="pin">
+<summary>DCR bilang "TV menolak PIN"</summary>
+<p>PIN di TV sudah berganti, misalnya karena TV dihidupkan ulang atau kamu menekan Ganti PIN. Ketuk <b>Pindai ulang</b> dan pindai QR yang baru. Kalau HP-mu sudah terlalu sering salah PIN, tunggu 5 menit.</p>
+</details>
+
+<details>
+<summary>HP tidak bisa tersambung ke TV</summary>
+<p>Pastikan HP dan TV berada di Wi-Fi yang sama (bukan data seluler, dan bukan jaringan tamu yang memisahkan perangkat). Pastikan dialog di TV masih terbuka, atau nyalakan <b>Remote HP: nyala terus</b>. Kalau alamat IP TV berubah karena router memberi alamat baru, pindai ulang QR-nya.</p>
+</details>
+
+<details>
+<summary>Samsung atau LG, bisa dipasang?</summary>
+<p>Tidak. Samsung memakai Tizen dan LG memakai webOS, dan keduanya bukan Android. DesktopTV butuh Android TV atau Google TV versi 8.0 ke atas.</p>
+</details>
+
+<details>
+<summary>TV box RAM kecil, lancar atau tidak?</summary>
+<p>Tidak bisa dijamin. Perangkat berRAM sekitar 1 GB kemungkinan terasa berat. Aplikasi ini belum diuji di perangkat seperti itu.</p>
+</details>
+
+<details>
+<summary>Jadwal Champions League atau Europa League kosong</summary>
+<p>Kemungkinan memang tidak ada pertandingan pada hari itu. Jadwalnya tampil kalau tim favoritmu dipilih dari daftar liga kompetisi itu, bukan dari liga domestiknya.</p>
+</details>
+
+<details>
+<summary>Jadwal sebuah liga kosong</summary>
+<p>Beberapa liga tidak tersedia di sumber data utama. Jadwalnya bisa dilengkapi lewat kunci API Gemini milikmu sendiri (opsional). Masukkan lewat kartu <b>Kunci Gemini</b> di DCR atau lewat menu widget sepakbola.</p>
+</details>
+
+<details>
+<summary>Apakah ada saluran TV bawaan?</summary>
+<p>Tidak. Pemutar IPTV di DesktopTV hanya pemutar. Kamu memasukkan playlist M3U atau akun Xtream milikmu sendiri.</p>
+</details>
+
+<details>
+<summary>Bisa dipakai di luar Indonesia?</summary>
+<p>Bisa. Pilih lokasi lewat GPS, dan waktu sholat dihitung dari lokasi itu. Tampilan aplikasi masih dalam Bahasa Indonesia.</p>
+</details>
+
+<details>
+<summary>Apakah ada pembaruan otomatis?</summary>
+<p>Ada, dan bisa dimatikan. Aplikasi memeriksa rilis terbaru dan menawarkan pembaruannya. Pembaruan terpasang langsung di atas versi lama, tanpa perlu mencopot.</p>
+</details>
+
+<details>
+<summary>Bagaimana tahu APK yang kupasang asli?</summary>
+<p>Buka <b>Pengaturan launcher → Tentang</b>. Tanda ✓ berarti APK-nya bertanda tangan resmi. Kalau tidak ada tanda itu, unduh ulang dari tautan di <a href="./#unduh">halaman unduh</a>.</p>
+</details>
+
+<details>
+<summary>Aplikasinya gratis?</summary>
+<p>Ya, gratis dan tanpa iklan. Kalau mau berterima kasih, ada tombol <b>Dukung pengembang</b> di menu Tentang, atau lewat <a href="https://saweria.co/riieltime">Saweria</a>. Tidak wajib.</p>
+</details>
+
+<details>
+<summary>Melapor masalah</summary>
+<p>Sebutkan <b>merek dan tipe TV atau TV box</b>, <b>versi Android</b>, dan <b>versi DesktopTV</b> (lihat menu Tentang). Tangkapan layar sangat membantu. Kirim lewat <a href="https://t.me/desktoptv">Telegram</a>, <a href="https://www.facebook.com/0xpraggs">Facebook</a>, atau <a href="https://x.com/0xPraggs">X</a>.</p>
+</details>
+
+<div class="disclaimer">
+<p>Aplikasi disediakan "apa adanya" tanpa jaminan apa pun, tersurat maupun tersirat. Pengembang tidak bertanggung jawab atas kerugian yang timbul dari penggunaan aplikasi ini. Pasang dan gunakan atas tanggung jawab sendiri.</p>
+</div>
+</div>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>DesktopTV &middot; gratis, tanpa iklan</span>
+<span><a href="https://t.me/desktoptv">Telegram</a> &middot; <a href="https://www.facebook.com/0xpraggs">Facebook</a> &middot; <a href="https://x.com/0xPraggs">X</a> &middot; <a href="https://saweria.co/riieltime">Dukung pengembang</a> &middot; <a href="https://github.com/riieltime/Desktoptv">GitHub</a></span>
+</div>
+</footer>
+</body>
+</html>
