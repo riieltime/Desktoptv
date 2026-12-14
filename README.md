@@ -6,6 +6,22 @@ Launcher Android TV bergaya Windows 11, dengan jam, cuaca, jadwal sholat, info s
 
 ---
 
+## Tampilan
+
+![Layar utama DesktopTV](screenshots/tv-beranda.jpg)
+
+![Pengaturan launcher](screenshots/tv-pengaturan.jpg)
+
+**DesktopTV Controller (DCR)** di HP: remote, radio, dan kustomisasi.
+
+<p>
+  <img src="screenshots/dcr-remote.jpg" width="31%" alt="Tab Remote">
+  <img src="screenshots/dcr-radio.jpg" width="31%" alt="Tab Radio">
+  <img src="screenshots/dcr-kustomisasi.jpg" width="31%" alt="Tab Kustomisasi">
+</p>
+
+---
+
 ## Fitur
 
 **Layar utama**
@@ -28,7 +44,7 @@ Launcher Android TV bergaya Windows 11, dengan jam, cuaca, jadwal sholat, info s
 - Menyambung ulang otomatis saat siaran terputus.
 
 **Radio**
-- Puluhan stasiun radio Indonesia bawaan, diputar di latar belakang dan terus berjalan saat kamu membuka menu lain.
+- 44 stasiun radio Indonesia bawaan, diputar di latar belakang dan terus berjalan saat kamu membuka menu lain.
 - Mini player di taskbar: stasiun yang sedang main, sebelumnya, putar dan berhenti, berikutnya.
 - Bisa menambah playlist radio sendiri.
 
