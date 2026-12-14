@@ -122,9 +122,10 @@ Ada, dan bisa dimatikan. Aplikasi memeriksa rilis terbaru dan menawarkan pembaru
 
 ## Unduh
 
+- **Paket lengkap v7.0** (launcher, aplikasi pendamping DCR, dan catatan): [sfile.co/Nwr07Iu4DTP](https://sfile.co/Nwr07Iu4DTP)
 - Channel Telegram: [t.me/desktoptv](https://t.me/desktoptv)
 
-<!-- Tambahkan tautan unduhan resmi lain di sini (misalnya halaman sfile) -->
+Setelah terpasang, tanda ✓ di menu **Tentang** berarti APK-nya asli.
 
 ---
 
