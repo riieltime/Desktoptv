@@ -2,6 +2,8 @@
 
 Launcher Android TV bergaya Windows 11, dengan jam, cuaca, jadwal sholat, info sepakbola, pemutar IPTV, dan radio dalam satu layar. Gratis, tanpa iklan.
 
+**Situs dan panduan bergambar: [riieltime.github.io/Desktoptv](https://riieltime.github.io/Desktoptv/)**
+
 > Aplikasi pendampingnya, **DesktopTV Controller (DCR)**, mengatur wallpaper, playlist, dan catatan dari HP, dan juga bisa dipakai sebagai remote TV.
 
 ---
@@ -122,6 +124,7 @@ Ada, dan bisa dimatikan. Aplikasi memeriksa rilis terbaru dan menawarkan pembaru
 
 ## Unduh
 
+- Situs resmi: [riieltime.github.io/Desktoptv](https://riieltime.github.io/Desktoptv/)
 - **Paket lengkap v7.0** (launcher, aplikasi pendamping DCR, dan catatan): [sfile.co/Nwr07Iu4DTP](https://sfile.co/Nwr07Iu4DTP)
 - Channel Telegram: [t.me/desktoptv](https://t.me/desktoptv)
 
